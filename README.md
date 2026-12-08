@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Gayathri Thalla</h1>
 
-<h3 align="center">Python Full-Stack Developer with **600+ hours of hands-on coding experience** and **150+ DSA problems solved**. Skilled in Python, JavaScript, React.js, Django, Node.js, Express.js, and SQL. Strong foundation in problem-solving, data structures, and full-stack web development, with a focus on building responsive and user-friendly applications.</h3>
+<h3 align="center">Python Full-Stack Developer with 600+ hours of hands-on coding experience and 150+ DSA problems solved. Skilled in Python, JavaScript, React.js, Django, Node.js, Express.js, and SQL. Strong foundation in problem-solving, data structures, and full-stack web development, with a focus on building responsive and user-friendly applications.</h3>
 
 <h3 align="left">👩‍💻 About Me:</h3>
 
